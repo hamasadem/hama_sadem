@@ -1,30 +1,200 @@
-<!doctype html>
+
+<!DOCTYPE html>
 <html lang="ckb" dir="rtl">
 <head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="theme-color" content="#10233f"><title>Hama Sade | Support</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#07111f">
+<title>Hama Sade | Support</title>
 <style>
-:root{color-scheme:dark;--bg:#101d33;--card:#1c2d49;--cyan:#12c9ef;--white:#f7fbff;--muted:#c3d0df}
-*{box-sizing:border-box}body{margin:0;min-height:100vh;padding:28px 16px 48px;background:radial-gradient(circle at 50% 0,#1b4265 0,#101d33 48%,#0b1425 100%);font-family:system-ui,sans-serif;color:var(--white)}
-.wrap{max-width:680px;margin:auto}header{text-align:center;padding:22px 12px 30px}.logo{width:112px;height:112px;margin:0 auto 18px;border:4px solid var(--cyan);border-radius:50%;display:grid;place-items:center;background:linear-gradient(145deg,#244b70,#101b30);box-shadow:0 0 28px #00c9f066;font-size:38px;font-weight:900}
-h1{font-size:clamp(32px,8vw,48px);margin:0 0 12px}.lead{font-size:19px;line-height:1.9;color:var(--muted);margin:auto;max-width:560px}.heart{color:#ff536b}.notice{text-align:center;color:#d6e5f4;margin:0 0 22px;font-size:15px}
-.cards{display:grid;gap:18px}.card{background:linear-gradient(145deg,#243954,var(--card));border:1px solid #ffffff12;border-radius:25px;padding:24px 22px;box-shadow:0 14px 34px #0003}
-.cardhead{display:flex;align-items:center;justify-content:center;gap:12px;margin-bottom:18px}.symbol{width:38px;height:38px;display:grid;place-items:center;border-radius:12px;background:#ffffff12;font-size:21px}
-h2{font-size:25px;color:var(--cyan);margin:0}.number{direction:ltr;text-align:center;font-size:24px;letter-spacing:1px;font-weight:650;margin:10px 0 20px;overflow-wrap:anywhere}
-.copy{width:100%;border:0;border-radius:16px;padding:17px 14px;color:white;font-size:18px;font-weight:700;background:linear-gradient(100deg,#08bce9,#0878f4);cursor:pointer}.copy.done{background:linear-gradient(100deg,#10a978,#087e68)}
-footer{text-align:center;color:var(--muted);padding:28px 10px 0;font-size:16px}.small{font-size:13px;color:#9fb1c5;margin-top:9px}
-@media(min-width:600px){body{padding-top:46px}.card{padding:28px 34px}}
-</style></head><body><main class="wrap">
-<header><div class="logo">HS</div><h1>Hama Sade</h1>
-<p class="lead">سووپاس بۆ هەموو پشتگیری و هاوکارییەکانتان، بەهۆی ئێوەیە کە ناوەڕۆکی کەناڵەکەمان زیاتر پێش دەکەوێت. <span class="heart">❤️</span></p></header>
-<p class="notice">بۆ سەپۆرت و پشتگیری، دەتوانن بۆ ئەم هەژمارانە باڵانس بنێرن <span class="heart">🤍</span></p>
-<section class="cards">
-<article class="card"><div class="cardhead"><span class="symbol">⚡</span><h2>FastPay</h2></div><div class="number">7508750785</div><button class="copy" data-copy="7508750785">📋 کۆپی ژمارەکە</button></article>
-<article class="card"><div class="cardhead"><span class="symbol">🏦</span><h2>FiB</h2></div><div class="number">7508750785</div><button class="copy" data-copy="7508750785">📋 کۆپی ژمارەکە</button></article>
-<article class="card"><div class="cardhead"><span class="symbol">💳</span><h2>Master Card</h2></div><div class="number">6342548184</div><button class="copy" data-copy="6342548184">📋 کۆپی ژمارەکە</button></article>
-<article class="card"><div class="cardhead"><span class="symbol">🟡</span><h2>Binance ID</h2></div><div class="number">843199557</div><button class="copy" data-copy="843199557">📋 کۆپی ژمارەکە</button></article>
-<article class="card"><div class="cardhead"><span class="symbol">₮</span><h2>USDT (BEP20)</h2></div><div class="number" style="font-size:16px">0x93002eddf687553c27b480e5833c10c85b5ea548</div><button class="copy" data-copy="0x93002eddf687553c27b480e5833c10c85b5ea548">📋 کۆپی ناونیشانەکە</button></article>
-</section><footer>سووپاس بۆ پشتگیریتان و سەپۆرتان <span class="heart">🤍</span><div class="small">Hama Sade • Official Support</div></footer>
-</main><script>
-document.querySelectorAll(".copy").forEach(b=>b.addEventListener("click",async()=>{const v=b.dataset.copy;try{await navigator.clipboard.writeText(v)}catch(e){const t=document.createElement("textarea");t.value=v;document.body.appendChild(t);t.select();document.execCommand("copy");t.remove()}b.textContent="✓ کۆپی کرا";b.classList.add("done");setTimeout(()=>{b.textContent=v.length>20?"📋 کۆپی ناونیشانەکە":"📋 کۆپی ژمارەکە";b.classList.remove("done")},1800)}));
-</script></body></html>
+*{box-sizing:border-box}
+body{
+margin:0;
+font-family:Arial,sans-serif;
+background:linear-gradient(145deg,#07111f,#10243a);
+color:#fff;
+min-height:100vh;
+padding:25px 15px;
+}
+.container{max-width:650px;margin:auto}
+.top{text-align:center;padding:25px 10px}
+.logo{
+width:125px;height:125px;object-fit:cover;
+border-radius:50%;border:4px solid #10c6cf;
+box-shadow:0 0 30px #10c6cf55;
+}
+h1{font-size:34px;margin:15px 0 5px}
+.subtitle{color:#a9bacb;font-size:15px}
+.languages{
+display:flex;justify-content:center;gap:10px;
+margin:20px 0 25px;flex-wrap:wrap
+}
+.languages button{
+background:#1c3045;color:white;border:1px solid #34516a;
+padding:11px 20px;border-radius:12px;
+font-size:14px;cursor:pointer
+}
+.languages button.active{
+background:#08aebc;border-color:#08aebc
+}
+.card{
+background:#14263a;border:1px solid #29445e;
+border-radius:18px;padding:22px;margin-bottom:16px;
+box-shadow:0 8px 25px #0003
+}
+.message{
+text-align:center;line-height:2;
+color:#e3edf5;font-size:16px
+}
+h2{font-size:21px;color:#27d2d5;margin:0 0 18px}
+.payment{
+background:#0c1b2b;border:1px solid #263e54;
+border-radius:13px;padding:15px;margin-top:12px
+}
+.payment-name{font-size:15px;color:#a9c0d3;margin-bottom:10px}
+.number{
+display:flex;align-items:center;justify-content:space-between;
+gap:8px;direction:ltr
+}
+.number span{
+font-size:15px;font-weight:bold;
+overflow-wrap:anywhere;color:#fff
+}
+.copy{
+background:#08aebc;color:#fff;border:0;
+padding:10px 15px;border-radius:9px;
+cursor:pointer;font-weight:bold;white-space:nowrap
+}
+.copy:active{transform:scale(.96)}
+.footer{
+text-align:center;color:#8fa7ba;
+font-size:13px;padding:20px
+}
+</style>
+</head>
+<body>
+<div class="container">
+
+<header class="top">
+<img src="logo.png" class="logo" alt="Hama Sade Logo">
+<h1>Hama Sade</h1>
+<p class="subtitle">Official Support & Donations</p>
+</header>
+
+<div class="languages">
+<button class="active" onclick="changeLang('ku',this)">کوردی</button>
+<button onclick="changeLang('ar',this)">العربية</button>
+<button onclick="changeLang('en',this)">English</button>
+</div>
+
+<div class="card">
+<p class="message" id="welcome">
+سووپاس بۆ هەموو پشتگیری و هاوکارییەکانتان،
+بەهۆی ئێوەیە کە ناوەڕۆکی کەناڵەکەمان زیاتر پێش دەکەوێت. ❤️
+</p>
+</div>
+
+<div class="card">
+<h2 id="heading">🤍 پشتگیری و سەپۆرت</h2>
+<p class="message" id="description">
+بۆ سەپۆرت و پشتگیری دەتوانن بۆ ئەم هەژمارانە باڵانس بنێرن.
+</p>
+
+<div id="payments"></div>
+</div>
+
+<div class="footer" id="footer">
+سووپاس بۆ پشتگیریتان و سەپۆرتان 🤍
+<br><br>
+© 2026 Hama Sade. All Rights Reserved.
+</div>
+
+</div>
+
+<script>
+const accounts = [
+["FastPay","7508750785"],
+["FiB","7508750785"],
+["Master Card","6342548184"],
+["Binance ID","843199557"],
+["USDT ( BEP20 )","0x93002eddf687553c27b480e5833c10c85b5ea548"]
+];
+
+const translations = {
+ku:{
+dir:"rtl",lang:"ckb",
+welcome:"سووپاس بۆ هەموو پشتگیری و هاوکارییەکانتان، بەهۆی ئێوەیە کە ناوەڕۆکی کەناڵەکەمان زیاتر پێش دەکەوێت. ❤️",
+heading:"🤍 پشتگیری و سەپۆرت",
+description:"بۆ سەپۆرت و پشتگیری دەتوانن بۆ ئەم هەژمارانە باڵانس بنێرن.",
+copy:"کۆپی",
+copied:"کۆپی کرا! ❤️",
+footer:"سووپاس بۆ پشتگیریتان و سەپۆرتان 🤍"
+},
+ar:{
+dir:"rtl",lang:"ar",
+welcome:"شكراً لكم على جميع أشكال الدعم والمساعدة، فبفضلكم يستمر محتوى قناتنا بالتطور والتقدم. ❤️",
+heading:"🤍 الدعم والمساندة",
+description:"لدعمنا ومساندتنا يمكنكم إرسال الرصيد إلى الحسابات التالية.",
+copy:"نسخ",
+copied:"تم النسخ! ❤️",
+footer:"شكراً لكم على دعمكم ومساندتكم 🤍"
+},
+en:{
+dir:"ltr",lang:"en",
+welcome:"Thank you for all your support and help. Because of you, our channel content continues to grow and improve. ❤️",
+heading:"🤍 Support & Donations",
+description:"To support us, you can send balance to the following accounts.",
+copy:"Copy",
+copied:"Copied! ❤️",
+footer:"Thank you for your support and kindness. 🤍"
+}
+};
+
+let currentLang="ku";
+
+function renderPayments(){
+const t=translations[currentLang];
+document.getElementById("payments").innerHTML=
+accounts.map(([name,value],i)=>`
+<div class="payment">
+<div class="payment-name">${name}</div>
+<div class="number">
+<span>${value}</span>
+<button class="copy" onclick="copyAccount(${i})">${t.copy}</button>
+</div>
+</div>
+`).join("");
+}
+
+function changeLang(lang,button){
+currentLang=lang;
+const t=translations[lang];
+document.documentElement.lang=t.lang;
+document.documentElement.dir=t.dir;
+
+document.getElementById("welcome").textContent=t.welcome;
+document.getElementById("heading").textContent=t.heading;
+document.getElementById("description").textContent=t.description;
+document.getElementById("footer").innerHTML=
+t.footer+"<br><br>© 2026 Hama Sade. All Rights Reserved.";
+
+document.querySelectorAll(".languages button")
+.forEach(b=>b.classList.remove("active"));
+button.classList.add("active");
+renderPayments();
+}
+
+async function copyAccount(i){
+const value=accounts[i][1];
+try{
+await navigator.clipboard.writeText(value);
+alert(translations[currentLang].copied);
+}catch(e){
+prompt("Copy:",value);
+}
+}
+
+renderPayments();
+</script>
+</body>
+</html>
